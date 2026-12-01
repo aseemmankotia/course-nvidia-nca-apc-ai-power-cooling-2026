@@ -1,0 +1,16 @@
+## Chapter 5: Rack Power Distribution and GPU Rack Density — Flashcards
+
+| # | Front (Question) | Back (Answer) |
+|---|-----------------|---------------|
+| 1 | Typical power density range for a traditional air-cooled enterprise server rack? | 5–10 kW per rack (up to ~15kW for high-density air-cooled configurations). Exam tip: this is the baseline for comparing against GPU rack density. |
+| 2 | Approximate power draw of a liquid-cooled NVIDIA GB200 NVL72 rack? | ~120 kW per rack. Exam tip: liquid cooling is what enables this density — far beyond what air cooling can dissipate. |
+| 3 | NEC continuous load derating rule for circuit breakers? | Provision continuous loads at only 80% of breaker rating (e.g., 30A breaker → 24A max continuous load). Exam tip: always apply the 80% rule when sizing PDU circuits. |
+| 4 | Rack PDU vs Floor PDU — key difference? | Rack PDU mounts in/on a single rack and distributes power to individual devices. Floor PDU is a larger standalone unit feeding multiple racks. Exam tip: floor PDU feeds rack PDUs via whips or busway. |
+| 5 | Busway vs hardwired floor PDU whips for row-level distribution? | Busway = overhead busbar with pluggable tap boxes, enables flexible rack reconfiguration without rewiring. Hardwired whips = fixed, harder to change. Exam tip: busway preferred for scalable hyperscale layouts. |
+| 6 | What is a 'power whip' in a data center? | A flexible conduit/cable assembly connecting a power source (busway tap box or floor PDU) to the rack PDU. Exam tip: technicians install/connect whips; they don't design the circuit. |
+| 7 | Switched PDU vs Monitored PDU — key capability difference? | Monitored PDU provides per-outlet metering only. Switched PDU adds remote on/off outlet control plus monitoring. Exam tip: 'control' = switched; 'metering only' = monitored. |
+| 8 | Why do GPU-dense AI racks draw far more power than traditional server racks? | GPUs have much higher per-chip TDP (hundreds of watts each) and are packed at high density per rack/server. Exam tip: it's TDP × density, not voltage differences. |
+| 9 | Who is responsible for rack-level power capacity planning and circuit design — technician or electrical engineer? | The electrical engineer designs circuit capacity and approves load additions; the technician installs/connects whips and monitors load within approved limits. Exam tip: escalate capacity questions to the EE, never self-approve. |
+| 10 | Technician finds a busway tap box near rated capacity before connecting a new GPU rack. Correct action? | Escalate to the electrical engineer/facilities team to verify available capacity BEFORE connecting — never rely on breaker trip as the safety check. Exam tip: proactive verification beats reactive breaker trip. |
+| 11 | Example: 100A busway tap at 415V 3-phase — what's the derated usable capacity? | 100A × 415V × √3 ≈ 71.9 kVA; at 80% continuous derating ≈ 57.5 kW usable. Exam tip: always derate before comparing to the rack's kW requirement. |
+| 12 | Basic PDU vs Metered PDU? | Basic PDU: no monitoring, just outlets. Metered PDU: local display of total current/power draw only, no per-outlet data, no remote control. Exam tip: feature order is Basic < Metered < Monitored < Switched. |

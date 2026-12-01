@@ -1,0 +1,16 @@
+## Chapter 9: Electrical and Mechanical Hazards, PPE, and Knowing Your Boundary — Flashcards
+
+| # | Front (Question) | Back (Answer) |
+|---|-----------------|---------------|
+| 1 | What are the core steps of a lockout/tagout (LOTO) procedure, in order? | Prepare → shut down equipment → isolate energy source → apply lock/tag → release stored energy → verify zero energy (try-test). Exam tip: verification (try-test) is the step most often skipped on exam scenarios. |
+| 2 | What is the 'arc-flash boundary'? | The approach distance at which an unprotected person could receive a second-degree burn from an arc-flash incident. Inside this boundary, arc-rated PPE matching the incident energy level is required. |
+| 3 | LOTO vs Energized Electrical Work Permit (EEWP) — when is each used? | LOTO: equipment CAN be de-energized before work. EEWP: work MUST be performed energized (e.g., diagnostics) and requires formal permit, hazard analysis, and arc-flash PPE. |
+| 4 | PPE for electrical arc-flash work vs liquid-cooling coolant leak — key difference? | Electrical: arc-rated clothing, insulated gloves, face/head shield, voltage-rated tools. Liquid-cooling: chemical-resistant gloves, goggles/face shield, fluid-resistant apron per coolant SDS — not arc-rated. |
+| 5 | What must happen immediately after applying locks/tags during LOTO? | Release or control any stored/residual energy (capacitors, springs, pressure), then verify zero energy state at the work point before touching equipment. |
+| 6 | What is the correct response when a task falls outside your authorized voltage/skill boundary? | Decline the task and escalate to a qualified/authorized person per facility policy — regardless of urgency, vendor pressure, or task duration. |
+| 7 | Who can remove a LOTO lock from equipment? | Generally only the person who applied it (or through a documented authorized removal procedure if that person is unavailable) — never a coworker just to 'save time.' |
+| 8 | What hazard category does a liquid spill near an open energized electrical connection create? | Immediate electrical hazard (shock/arc risk) — correct response is de-energize/LOTO the equipment first, then address the spill; never clean a leak near live conductors. |
+| 9 | What is the escalation rule when discovering an unverified or improperly isolated energy source? | Stop work immediately, do not assume isolation is safe, and escalate to a qualified/authorized person to re-verify zero energy state before any work continues. |
+| 10 | What qualifies a person to work on energized electrical equipment under NFPA-style safety programs? | Formal 'qualified person' status: documented training, demonstrated skill, and knowledge of hazards/PPE for the specific equipment and voltage class — not general facility experience alone. |
+| 11 | What should accompany cross-team handoff when a job is paused mid-LOTO (e.g., shift change)? | Documented handoff noting lock/tag status, verification state, remaining steps, and the next qualified person taking ownership — never leave LOTO status verbally implied. |
+| 12 | Mechanical hazard example in a data center and its control | Pinch points / stored mechanical energy (e.g., rack rails, fan assemblies) — control via mechanical lockout (blocks, pins) in addition to electrical LOTO when stored kinetic/spring energy is present. |
